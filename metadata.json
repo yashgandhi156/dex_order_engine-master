@@ -1,0 +1,4 @@
+{
+  "name": "DEX Order Engine Visualizer",
+  "description": "A high-fidelity simulation dashboard for a High-Frequency Trading backend. Visualizes the lifecycle of Market, Limit, and Sniper orders through a simulated Fastify/Redis/BullMQ architecture using React."
+}
